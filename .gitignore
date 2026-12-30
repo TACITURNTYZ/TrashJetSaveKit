@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.map
+*.dll
+*.exe
+*.zip
+
+# Local runtime data
+TrashJetSaveKit/saves/
+TrashJetSaveKit/savekit.log
+TrashJetSaveKit/settings.json
+installed_game.txt
+
+# OS
+Thumbs.db
+Desktop.ini

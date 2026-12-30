@@ -1,0 +1,2 @@
+; TrashJetSaveKit - minimal mod list (save tool only)
+TrashJetSaveKit : 1
